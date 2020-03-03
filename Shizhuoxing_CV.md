@@ -1,4 +1,5 @@
-## EDUCATION                                                                                                                                                     #### Zhejiang Sci-Tech University (ZSTU)                                                Hangzhou, China
+## EDUCATION
+#### Zhejiang Sci-Tech University (ZSTU)                                                Hangzhou, China
 #### M.S in Bioinformatics                                                              Sep. 2011 - Apr. 2014
 Supervisor: Prof. Yuhua Yao & Prof. Qi Dai
 Thesis Title: “Study on some information extraction algorithm in protein subcellular localization prediction”
