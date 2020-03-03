@@ -31,7 +31,7 @@ In these projects, I was mainly responsible for design new algorithms to analyze
 #### Graduate Student                                                                 Sep. 2011 - Sep. 2014
 -	Participated in a project of National Natural Science Foundation of China. It mainly designs feature extraction methods based on proteins sequence information, structure information and homologous information, combines with machine learning models such as SVM/KNN/BP neural network to predict proteins structure and function.
 
-## PROFESSIONAL SKILLS                                                                                                                                                                                                                             
+## PROFESSIONAL SKILLS
 Proficient in Perl, R, Matlab, Python, Linux
 Rich experience in NGS and TGS data analysis
 Rich experience in bioinformatics and machine learning algorithm developing
@@ -56,6 +56,6 @@ International Conference on Computational Systems Biology                       
 Oral and Poster presentation                                                                 Aug. 24, 2014
 Title: “Apoptosis proteins subcellular localization prediction based on the knowledge mining of amino acid index database”
 
-##LEADERSHIP AND ACTIVITIES                                                                                                
+## LEADERSHIP AND ACTIVITIES                                                                                                
 President & Captain, BGI football Club                                                        2015 - Present
 Director, Graduate student research center, College of life science at ZSTU                   Sep. 2012 - Sep. 2013
