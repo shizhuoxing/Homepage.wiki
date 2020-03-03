@@ -10,7 +10,10 @@ Award: National scholarship, Excellent graduate degree thesis, Outstanding gradu
 Major Subjects: Molecular biology, Biochemistry, Genetics, Cell Biology, Biostatistics, etc.
 Award: GDOU 2010, 2011 Outstanding student scholarship
 
-## RESEARCH EXPERIENCE                                                                                                                                                                                                                              
+## RESEARCH EXPERIENCE
+#### Beijing Genomics Institute (BGI)  
+#### Assistant Research Fellow
+                                                                                                                                                                                                                              
 #### Beijing Genomics Institute (BGI)                                                     Shenzhen, China
 #### Bioinformatics Scientist, R&D Dept of BGI Tech                                       Sep. 2014 - Present
 Development: Responsible for development of bioinformatics algorithms, software and pipelines, involving the application of DNA-seq and RNA-seq in NGS and TGS platform, mainly producing software and patents. Below is a list of bioinformatics pipelines I was responsible for/participation in developing:
