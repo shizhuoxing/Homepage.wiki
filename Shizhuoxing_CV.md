@@ -11,7 +11,7 @@ Major Subjects: Molecular biology, Biochemistry, Genetics, Cell Biology, Biostat
 Award: GDOU 2010, 2011 Outstanding student scholarship
 
 ## RESEARCH EXPERIENCE
-#### Beijing Genomics Institute (BGI)  
+#### State Key Laboratory of Ophthalmology (SKLO), Sun Yat-Sen University  
 #### Assistant Research Fellow
                                                                                                                                                                                                                               
 #### Beijing Genomics Institute (BGI)                                                     Shenzhen, China
